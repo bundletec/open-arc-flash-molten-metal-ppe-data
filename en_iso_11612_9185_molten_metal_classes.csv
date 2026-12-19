@@ -1,0 +1,9 @@
+hazard_code,standard_ref,class_level,threshold_spec,material_physics_notes,verified_ppe_benchmark
+D1,EN ISO 9185 / 11612,Class D1,100 g molten aluminum at 780 C,Minimum entry-level aluminum splash resistance,Light secondary splash apron
+D2,EN ISO 9185 / 11612,Class D2,200 g molten aluminum at 780 C,Standard foundry melt-deck protection,Standard FR blend
+D3,EN ISO 9185 / 11612,Class D3,>= 350 g molten aluminum at 780 C,Highest EN ISO 9185 aluminum splash class; non-stick Leidenfrost vapor cushion prevents aramid wetting,Korgan MARLAN PLUS 350 g/m2 (357-360 g certified; 1050 g extreme lab pour zero PVC damage)
+E1,EN ISO 9185 / 11612,Class E1,60 g molten iron at 1400 C,Light iron spark and droplet resistance,Welding / light foundry jacket
+E2,EN ISO 9185 / 11612,Class E2,120 g molten iron at 1400 C,Moderate iron cupola / induction furnace splash,Medium foundry suit
+E3,EN ISO 9185 / 11612,Class E3,>= 200 g molten iron at 1400 C,Highest EN ISO 9185 molten iron splash class,Korgan 350 g/m2 & Molten Extreme 615 g/m2 (208-212 g verified; 50 washes EN ISO 15797)
+C1,EN ISO 6942 / 11612,Class C1,RHTI24 7.0 to <20.0 s at 20 kW/m2,Continuous shift breathable radiant heat protection,Korgan single-layer 350 g/m2 (-61% lighter than legacy 900 g/m2 suits)
+C2,EN ISO 6942 / 11612,Class C2,RHTI24 20.0 to <50.0 s at 20 kW/m2,Heavy furnace tapping and rotary kiln radiant heat without aluminized foil delamination,Molten Extreme 3-layer non-aluminized 615 g/m2 (AITEX CE 0161 RHTI24 = 37.4 s)
