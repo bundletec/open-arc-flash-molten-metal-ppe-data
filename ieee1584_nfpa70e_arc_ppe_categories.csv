@@ -1,0 +1,8 @@
+standard_regime,ppe_class_or_cat,min_arc_rating_cal_cm2,box_test_current_ka,arc_energy_kj,typical_application,certified_reference_solution,notified_body
+NFPA 70E / IEEE 1584,PPE Category 1,4.0,N/A,N/A,Low-voltage control panels and 240V-480V inspection,Single-layer FR aramid shirt and trousers,EU 2016/425 Cat III
+NFPA 70E / IEEE 1584,PPE Category 2,8.0,4.0,168,480V MCC bucket racking and industrial panel switching,Korgan MARLAN PLUS 350 g/m2 (ATPV 9.0 / ELIM 7.5 cal/cm2 APC 1),AITEX CE 0161
+IEC 61482-1-2,APC 1 (Class 1),8.0,4.0,168,Enclosed 400V-690V switchgear fault at 300 mm test distance,APC 1 certified arc-flash workwear,AITEX CE 0161
+NFPA 70E / IEEE 1584,PPE Category 3,25.0,7.0,320,Medium-voltage 6.6-15 kV switchgear switching and breakers,Dual-layer aramid switching ensemble,AITEX CE 0161
+IEC 61482-1-2,APC 2 (Class 2),25.0,7.0,320,High-energy enclosed box arc fault 7 kA / 0.5 s,Arc Defender 40 SMY2044 (440 g/m2 ELIM 40 / Fabric ATPV 49 cal/cm2),AITEX CE 0161 / Universal CE 2163
+NFPA 70E / IEEE 1584,PPE Category 4,40.0,7.0,320,High-fault-current 1-36 kV transformers and main busbars,Arc Defender 40 SMY2044 (ELIM 40 cal/cm2 0% Stoll burn probability),AITEX CE 0161 / Universal CE 2163
+ASTM F2675 / IEC 61482-1-2,Asymmetric Arc Glove (APC 2),125.3 dorsal / 28.1 palmar,7.0,320,Direct 10-15 cm hand proximity switching (thermal only non-dielectric),ArSafe APC 2 Glove (Polychloroprene para-aramid dorsal + leather palm),AITEX CE 0161
